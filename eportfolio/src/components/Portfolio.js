@@ -8,7 +8,6 @@ import carousel1 from '../imgs/youFeed.png';
 import carousel2 from '../imgs/GardenSpace.png';
 import carousel3 from '../imgs/atlas.png';
 import carousel4 from '../imgs/OurFamily2.png';
-import carousel5 from '../imgs/Mexikhaanaa.png';
 import carousel6 from '../imgs/Veeve4.png';
 import carousel7 from '../imgs/syanptech.png';
 import carousel8 from '../imgs/dirtmasters.png';
@@ -27,16 +26,15 @@ import carouselDB from '../imgs/langpal.png';
 
 export default function Portfolio(props) {
   return (
-    <div style={{width: '60vw'}}>
-      <div style={{backgroundColor: 'lightgray', marginTop: '4.15%', height: '0.2rem', marginLeft: '-19%', boxShadow: '0px 1px 8px white'}}></div>
-      <div style={{position: 'absolute', borderRight: '420px solid black', height: '714px', width: '100%', backgroundColor: 'pink', borderLeft: '420px solid #11041e', opacity: '0.23', maxWidth: '70vw'}}></div>
+    <div className="portfolio-page">
+      <div className="deco-line deco-line-gray"></div>
+      <div className="portfolio-glow" aria-hidden="true"></div>
 
-      <div className='carousal-parent' style={{position: 'static', width: '990px', marginTop: '2%', marginLeft: '19.4%', boxShadow: '28px 79px 220px rgba(255, 192, 203, 0.2085)'}}>
-        <Carousel style={{backgroundColor: 'black', border: '8px solid black', borderRadius: '3rem', borderTop: '13px solid black'}}>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.supermarketnews.com/grocery-technology/albertsons-to-test-veeve-smart-shopping-cart' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+      <div className='carousal-parent'>
+        <Carousel className="portfolio-carousel">
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.supermarketnews.com/grocery-technology/albertsons-to-test-veeve-smart-shopping-cart' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel11}
                 alt="First slide"
               /></a>
@@ -46,13 +44,12 @@ export default function Portfolio(props) {
                 <em>"Albertsons</em>&nbsp;to test <em>Veeve</em>&nbsp;smart shopping cart"&nbsp;&nbsp;- Supermarket News&nbsp;&nbsp;&nbsp;&nbsp;<a rel="noreferrer" target="_blank" href="https://www.linkedin.com/company/veeveai/"><FontAwesomeIcon icon={faLinkedin} style={{color: "white", height: "21.8px"}}/></a>
                 </h5>
               <p className='pb-4 p'>Austin, Texas</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.ixana.ai/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.ixana.ai/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselAB}
                 alt="Fifth slide"
               /></a>
@@ -60,14 +57,13 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5 style={{marginBottom: '0px'}}><em>10XAR:</em>&nbsp;&nbsp;&nbsp; Pioneer Technology - Physical AI Electronics Manufacturing&nbsp;&nbsp;&nbsp;&nbsp;<a rel="noreferrer" target="_blank" href="https://www.linkedin.com/company/ixanahq/"><FontAwesomeIcon icon={faLinkedin} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
 
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://synaptechuw.org/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://synaptechuw.org/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel7}
                 alt="Second slide"
               /></a>
@@ -77,13 +73,12 @@ export default function Portfolio(props) {
                 <a rel="noreferrer" target="_blank" href="https://github.com/synaptech-uw/uwsynaptech-website"><FontAwesomeIcon icon={faGithubSquare} style={{color: "white", height: "21.8px"}}/></a>
               </h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://theatlasapp.co/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://theatlasapp.co/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel3}
                 alt="Third slide"
               /></a>
@@ -91,13 +86,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5><em>atlas:</em>&nbsp;&nbsp;&nbsp; Siteware & Early Start-Up&nbsp;&nbsp;&nbsp;<a rel="noreferrer" target="_blank" href="https://www.linkedin.com/company/theatlasapp/posts/?feedView=all"><FontAwesomeIcon icon={faLinkedin} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://youfeed.io/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://youfeed.io/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel1}
                 alt="Fourth slide"
               /></a>
@@ -105,13 +99,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5><em>YouFeed.IO:</em>&nbsp;&nbsp;&nbsp;Early Stage Mobile App - Software Design & Development</h5>
               <p className='pb-4 p'>Austin, Texas</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.lang-pal.com/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.lang-pal.com/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselDB}
                 alt="Sixth slide"
               /></a>
@@ -121,13 +114,12 @@ export default function Portfolio(props) {
 
               </h5>
               <p className='pb-4 p'>Camas, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.instagram.com/eatmexikhana/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.instagram.com/eatmexikhana/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselY}
                 alt="Seventh slide"
               /></a>
@@ -135,13 +127,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5><em>MexiKhana LLC:</em>&nbsp;&nbsp;&nbsp; Siteware & Design</h5>
               <p className='pb-4 p'>Portland, Oregon</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://veeve.io/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://veeve.io/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel6}
                 alt="Fifth slide"
               /></a>
@@ -149,13 +140,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5 style={{marginBottom: '0px'}}><em>Veeve.IO:</em>&nbsp;&nbsp;&nbsp;Pioneer Shopping & Smart Cart Start-Up&nbsp;&nbsp;&nbsp;<a rel="noreferrer" target="_blank" href="https://www.linkedin.com/company/veeveai/"><FontAwesomeIcon icon={faLinkedin} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Austin, Texas</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://github.com/Info-443-Spring-2023/project-2-NodeJS.git' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://github.com/Info-443-Spring-2023/project-2-NodeJS.git' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselA}
                 alt="Twelveth slide"
               /></a>
@@ -164,13 +154,12 @@ export default function Portfolio(props) {
               <h5><em>NodeJS Architectural Model:</em>&nbsp;&nbsp;&nbsp;Open-Source System Software Guide&nbsp;&nbsp;&nbsp;
               <a rel="noreferrer" target="_blank" href="https://github.com/Info-443-Spring-2023/project-2-NodeJS"><FontAwesomeIcon icon={faGithubSquare} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://apptopia.com/ios/app/1581205588/about' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://apptopia.com/ios/app/1581205588/about' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselBB}
                 alt="Fifth slide"
               /></a>
@@ -178,13 +167,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5 style={{marginBottom: '0px'}}><em>Shades:</em>&nbsp;&nbsp;&nbsp;Landing Page Development for Life & News App&nbsp;&nbsp;&nbsp;<a rel="noreferrer" target="_blank" href="https://www.linkedin.com/company/shades-news/"><FontAwesomeIcon icon={faLinkedin} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://docs.google.com/presentation/d/1E36n9jn_-QYEovrSV2GTvDzJF1sB1dRnxEPbqeOCc68/edit#slide=id.g10c7f33c797_94_0' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://docs.google.com/presentation/d/1E36n9jn_-QYEovrSV2GTvDzJF1sB1dRnxEPbqeOCc68/edit#slide=id.g10c7f33c797_94_0' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselX}
                 alt="Eighth slide"
               /></a>
@@ -192,13 +180,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5><em>Habitat:</em>&nbsp;&nbsp;&nbsp; Mobile App Prototype</h5>
               <p className='pb-4 p'>UW Women in Informatics 10th Annual Hackathon</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.dirtmastersinc.com/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.dirtmastersinc.com/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel8}
                 alt="Ninth slide"
               /></a>
@@ -206,13 +193,12 @@ export default function Portfolio(props) {
             <Carousel.Caption>
               <h5><em>Dirt Masters, Inc:</em>&nbsp;&nbsp;&nbsp;IT Consulting with Hewlett-Packard Enterprise & Buerk Center for Entrepreneurship</h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://gardenspace-muse.web.app/home' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://gardenspace-muse.web.app/home' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel2}
                 alt="First slide"
               /></a>
@@ -223,13 +209,12 @@ export default function Portfolio(props) {
                 <a rel="noreferrer" target="_blank" href="https://github.com/efra-tech/icapstone"><FontAwesomeIcon icon={faGithubSquare} style={{color: "white", height: "21.8px"}}/></a>
                 </h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://family-app-7c595.web.app/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://family-app-7c595.web.app/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel4}
                 alt="Tenth slide"
               /></a>
@@ -239,13 +224,12 @@ export default function Portfolio(props) {
               <a rel="noreferrer" target="_blank" href="https://github.com/info340b-wi23/project-efra-tech"><FontAwesomeIcon icon={faGithubSquare} style={{color: "white", height: "21.8px"}}/></a>
               </h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://j9ivbt-lily-shen.shinyapps.io/final-project-safjam/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://j9ivbt-lily-shen.shinyapps.io/final-project-safjam/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carousel9}
                 alt="Eleventh slide"
               /></a>
@@ -254,14 +238,13 @@ export default function Portfolio(props) {
               <h5><em>Electric Vehicles in WA:</em>&nbsp;&nbsp;&nbsp;Interactive Data Analysis and Full Stack Website&nbsp;&nbsp;&nbsp;
               <a rel="noreferrer" target="_blank" href="https://github.com/info-201a-sp22/final-project-safjam?tab=readme-ov-file"><FontAwesomeIcon icon={faGithubSquare} style={{color: "white", height: "21.8px"}}/></a></h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
 
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://precious-pixie-1d2d84.netlify.app/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://precious-pixie-1d2d84.netlify.app/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselN}
                 alt="Sixth slide"
               /></a>
@@ -270,14 +253,13 @@ export default function Portfolio(props) {
               <h5><em>Interactive JavaScript:</em>&nbsp;&nbsp;&nbsp;Generate A Password Website&nbsp;&nbsp;&nbsp;
               </h5>
               <p className='pb-4 p'>Camas, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
 
-          <Carousel.Item style={{maxHeight: '650px'}}>
-            <div style={{height: '650px'}}>
-              <a href='https://www.rolandyorkhair.com/' target='_blank' rel='noreferrer'><img style={{borderRadius: '2.6rem', borderBottomLeftRadius: '0', border: '2px solid white'}}
-                className="d-block w-100"
+          <Carousel.Item>
+            <div className="portfolio-slide">
+              <a href='https://www.rolandyorkhair.com/' target='_blank' rel='noreferrer'><img className="d-block w-100 portfolio-slide-img"
                 src={carouselCB}
                 alt="Sixth slide"
               /></a>
@@ -286,7 +268,7 @@ export default function Portfolio(props) {
               <h5><em>Roland York Hair:</em>&nbsp;&nbsp;&nbsp;Landing Page & Gallery Website&nbsp;&nbsp;&nbsp;
               </h5>
               <p className='pb-4 p'>Seattle, Washington</p>
-              <p style={{fontSize: '0.3rem'}}> &nbsp;</p>
+              <p className="portfolio-caption-spacer"> &nbsp;</p>
             </Carousel.Caption>
           </Carousel.Item>
 
@@ -294,8 +276,8 @@ export default function Portfolio(props) {
         </Carousel>
       </div>
 
-      <div style={{backgroundColor: 'lightgray', marginTop: '2.2%', height: '0.2rem', marginLeft: '-10%', boxShadow: '0px 1px 8px white'}}></div>
-      <div style={{backgroundColor: 'lightgray', marginTop: '2.2%', height: '0.2rem', marginLeft: '-20%', boxShadow: '0px 1px 8px white'}}></div>
+      <div className="deco-line deco-line-gray deco-line-spaced"></div>
+      <div className="deco-line deco-line-gray"></div>
     </div>
   );
 }

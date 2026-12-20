@@ -5,6 +5,7 @@ import Navbar from './Navbar';
 import Bio from './Bio';
 import Resume from './Resume';
 import Portfolio from './Portfolio';
+import Footer from './Footer';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -12,23 +13,23 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 
 export default function App(props) {
   return (
-    <div>
-      <header>
+    <div className="app-shell">
+      <header className="app-header">
         <Navbar />
       </header>
 
-      <main>
-        <Routes>
-          <Route path='/' element={ <Bio /> } />
-          <Route path='resume' element={ <Resume /> } />
-          <Route path='portfolio' element={ <Portfolio /> } />
-          <Route path='*' element={ <Navigate to='/' /> } />
-        </Routes>
-      </main>
+      <div className="app-content">
+        <main className="app-main">
+          <Routes>
+            <Route path='/' element={ <Bio /> } />
+            <Route path='resume' element={ <Resume /> } />
+            <Route path='portfolio' element={ <Portfolio /> } />
+            <Route path='*' element={ <Navigate to='/' /> } />
+          </Routes>
+        </main>
 
-      <footer>
-
-      </footer>
+        <Footer />
+      </div>
     </div>
   );
 }
