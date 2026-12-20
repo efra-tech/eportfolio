@@ -14,7 +14,6 @@ export default function Navbar(props) {
 
   let ani = "none";
   let brandProp = deactiveColor;
-  let smallIconShow = 'hide'
 
   const [brandShow, setBrandShow] = useState(false);
   function changeBrandOn(evt){
@@ -26,7 +25,6 @@ export default function Navbar(props) {
   if(brandShow === true) {
     brandProp = activeColor;
     ani = "shake 0.9s"
-    smallIconShow = 'show';
   } else {
     brandProp = deactiveColor;
   }
@@ -84,59 +82,48 @@ export default function Navbar(props) {
 
 
   return (
-    <nav onMouseOver={changeBrandOn} onMouseOut={changeBrandOff} className={'main site-nav' + (brandShow ? ' is-expanded' : '')}>
-      <ul className='navbar navbar-nav site-nav-list'>
-
-        <li className='d-flex site-nav-brand'>
-          <NavLink to="/" className='d-flex site-nav-link'>
-            <div className='nav-icon'><FontAwesomeIcon icon={ faHandScissors } className="site-nav-brand-icon" style={{color: brandProp, animation: ani}}/></div>
-            <div className='nav-name site-nav-brand-name' style={{color: brandProp}}><p>Efra</p>Ahsan</div>
+    <nav className="main site-nav">
+      <div className="site-nav-bar">
+        <div className="site-nav-left">
+          <NavLink to="/" className="site-nav-brand" onMouseOver={changeBrandOn} onMouseOut={changeBrandOff}>
+            <FontAwesomeIcon icon={faHandScissors} className="site-nav-brand-icon" style={{color: brandProp, animation: ani}} />
+            <span className="site-nav-brand-name" style={{color: brandProp}}>Efra Ahsan</span>
           </NavLink>
-        </li>
 
-        <div className="site-nav-spacer"></div>
-
-        <li className='nav-item' onMouseOver={hoverHighlightOn} onMouseOut={hoverHighlightOff}>
-          <NavLink to="/" className='d-flex site-nav-link'>
-            <div className='nav-icon'><FontAwesomeIcon icon={faFingerprint} className="site-nav-icon" style={{color: li1color}}/></div>
-            <div className='nav-name site-nav-label' style={{color: li1color}}>bio</div>
-          </NavLink>
-        </li>
-
-        <li className='nav-item' onMouseOver={hoverHighlightOn2} onMouseOut={hoverHighlightOff2}>
-          <NavLink to="/resume" className='d-flex site-nav-link'>
-            <div className='nav-icon'><FontAwesomeIcon icon={faPenRuler} className="site-nav-icon site-nav-icon-resume" style={{color: li2color}}/></div>
-            <div className='nav-name site-nav-label' style={{color: li2color}}>{'  resume'}</div>
-          </NavLink>
-        </li>
-
-        <li className='nav-item' onMouseOver={hoverHighlightOn3} onMouseOut={hoverHighlightOff3}>
-          <NavLink to="/portfolio" className='d-flex site-nav-link'>
-            <div className='nav-icon'><FontAwesomeIcon icon={faLayerGroup} className="site-nav-icon" style={{color: li3color}}/></div>
-            <div className='nav-name site-nav-label' style={{color: li3color}}>portfolio</div>
-          </NavLink>
-        </li>
-
-        <li className='d-flex site-nav-social'>
-          <li className={'nav-item p-3 ' + smallIconShow} onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall}>
-            <Link rel="noreferrer" target="_blank" to="https://www.linkedin.com/in/efra-ahsan-4b49a0228/" className='d-flex'>
-              <div className='nav-icon'><FontAwesomeIcon icon={faLinkedin} className="site-nav-social-icon" /></div>
+          <div className="site-nav-social">
+            <Link rel="noreferrer" target="_blank" to="https://www.linkedin.com/in/efra-ahsan-4b49a0228/" className="site-nav-social-link" onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall} aria-label="LinkedIn">
+              <FontAwesomeIcon icon={faLinkedin} className="site-nav-social-icon" />
             </Link>
-          </li>
-
-          <li className={'nav-item p-3 ' + smallIconShow} onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall}>
-            <Link rel="noreferrer" target="_blank" to="https://github.com/efra-tech" className='d-flex'>
-              <div className='nav-icon'><FontAwesomeIcon icon={faGithubSquare} className="site-nav-social-icon" /></div>
+            <Link rel="noreferrer" target="_blank" to="https://github.com/efra-tech" className="site-nav-social-link" onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall} aria-label="GitHub">
+              <FontAwesomeIcon icon={faGithubSquare} className="site-nav-social-icon" />
             </Link>
-          </li>
-
-          <li className={'nav-item p-3 ' + smallIconShow} onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall}>
-            <Link rel="noreferrer" target="_blank" to="https://www.fiverr.com/efra3ahsan?public_mode=true" className='d-flex'>
-              <div className='nav-icon'><img src={Logo} alt="Fiverr logo" className="site-nav-fiverr" /></div>
+            <Link rel="noreferrer" target="_blank" to="https://www.fiverr.com/efra3ahsan?public_mode=true" className="site-nav-social-link" onMouseOver={hoverHighlightOnSmall} onMouseOut={hoverHighlightOffSmall} aria-label="Fiverr">
+              <img src={Logo} alt="Fiverr logo" className="site-nav-fiverr" />
             </Link>
+          </div>
+        </div>
+
+        <ul className="site-nav-links">
+          <li onMouseOver={hoverHighlightOn} onMouseOut={hoverHighlightOff}>
+            <NavLink to="/" className="site-nav-link">
+              <FontAwesomeIcon icon={faFingerprint} className="site-nav-icon" style={{color: li1color}} />
+              <span className="site-nav-label" style={{color: li1color}}>bio</span>
+            </NavLink>
           </li>
-        </li>
-      </ul>
+          <li onMouseOver={hoverHighlightOn2} onMouseOut={hoverHighlightOff2}>
+            <NavLink to="/resume" className="site-nav-link">
+              <FontAwesomeIcon icon={faPenRuler} className="site-nav-icon" style={{color: li2color}} />
+              <span className="site-nav-label" style={{color: li2color}}>resume</span>
+            </NavLink>
+          </li>
+          <li onMouseOver={hoverHighlightOn3} onMouseOut={hoverHighlightOff3}>
+            <NavLink to="/portfolio" className="site-nav-link">
+              <FontAwesomeIcon icon={faLayerGroup} className="site-nav-icon" style={{color: li3color}} />
+              <span className="site-nav-label" style={{color: li3color}}>portfolio</span>
+            </NavLink>
+          </li>
+        </ul>
+      </div>
     </nav>
   );
 }
