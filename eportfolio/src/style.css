@@ -70,6 +70,7 @@ svg {
 }
 
 .site-nav-bar {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
@@ -101,17 +102,26 @@ svg {
 }
 
 .site-nav-brand-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   font-family: 'Short Stack', 'short stack', sans-serif;
   font-size: 22px;
-  line-height: 1;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 0.95;
   white-space: nowrap;
+}
+
+.site-nav-brand-name span {
+  display: block;
 }
 
 .site-nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   gap: 0.55rem 1.1rem;
   list-style: none;
   margin: 0.15rem 0 0;
@@ -126,9 +136,11 @@ svg {
 }
 
 .site-nav-label {
+  font-family: 'Short Stack', 'short stack', sans-serif;
   font-size: 18px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
   white-space: nowrap;
 }
 
@@ -391,7 +403,7 @@ h5 a:hover {
   left: auto;
   right: auto;
   bottom: auto;
-  padding: 1rem 1.1rem 1.7rem;
+  padding: 0.85rem 1.1rem 1.2rem;
   color: #fff;
 }
 
@@ -399,7 +411,7 @@ h5 a:hover {
   position: relative;
   width: 100%;
   max-width: 990px;
-  margin: 0.85rem auto 0;
+  margin: 0.55rem auto 0;
   box-shadow: 28px 79px 220px rgba(255, 192, 203, 0.2085);
 }
 
@@ -507,7 +519,7 @@ h5 a:hover {
 }
 
 .resume-pdf-panel {
-  height: min(64vh, calc(100dvh - 26rem));
+  height: min(62vh, calc(100dvh - 28rem));
   min-height: 22rem;
   border-top: 13px solid black;
   padding: 0.6rem 0.4rem 0.8rem;
@@ -523,7 +535,7 @@ h5 a:hover {
 .publications-panel {
   color: white;
   font-size: 1.05rem;
-  height: min(66vh, calc(100dvh - 26rem));
+  height: min(64vh, calc(100dvh - 28rem));
   min-height: 24rem;
   display: flex;
   flex-direction: column;
@@ -739,8 +751,15 @@ h5 a:hover {
   }
 
   .site-nav-links {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: auto;
+    justify-content: center;
     gap: 0.7rem 1.5rem;
-    margin-top: 0;
+    margin: 0;
+    z-index: 1;
   }
 
   .app-content {
@@ -908,7 +927,7 @@ h5 a:hover {
   }
 
   .resume-pdf-panel {
-    height: calc(100dvh - 26rem);
+    height: calc(100dvh - 28rem);
     max-height: 75.5vh;
     max-width: 72rem;
     margin-left: auto;
@@ -916,7 +935,7 @@ h5 a:hover {
   }
 
   .publications-panel {
-    height: calc(100dvh - 26rem);
+    height: calc(100dvh - 28rem);
     max-height: 74.5vh;
     max-width: 72rem;
     margin-left: auto;
@@ -967,7 +986,7 @@ h5 a:hover {
 
   .site-nav-links {
     width: 100%;
-    justify-content: flex-start;
+    justify-content: center;
     gap: 0.55rem 1rem;
   }
 

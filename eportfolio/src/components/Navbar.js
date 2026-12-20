@@ -87,7 +87,7 @@ export default function Navbar(props) {
         <div className="site-nav-left">
           <NavLink to="/" className="site-nav-brand" onMouseOver={changeBrandOn} onMouseOut={changeBrandOff}>
             <FontAwesomeIcon icon={faHandScissors} className="site-nav-brand-icon" style={{color: brandProp, animation: ani}} />
-            <span className="site-nav-brand-name" style={{color: brandProp}}>Efra Ahsan</span>
+            <span className="site-nav-brand-name" style={{color: brandProp}}><span>Efra</span><span>Ahsan</span></span>
           </NavLink>
 
           <div className="site-nav-social">
