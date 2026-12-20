@@ -350,6 +350,7 @@ h5 a:hover {
   margin: 0.1em auto 1em;
   border-radius: 100%;
   object-fit: cover;
+  object-position: center;
   background: #0a0213;
   box-shadow: 0px 0px 4px;
   background-size: cover;
