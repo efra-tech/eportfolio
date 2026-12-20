@@ -43,9 +43,9 @@ export default function SummaryDiv(props) {
         <div className="publication-item publication-item-alt">
           <p className='pt-4'><em className="publication-role">Synaptech @ UW</em> - Programming, Design Lead, Website Team Lead</p>
             <p className="publication-date">Sept 2021 - June 2023</p>
-            <p className="publication-copy"><em className="publication-subdate">Sept 2022 - June 2023<a className='p-2'></a></em>Website Project: Development of React.JS siteware and brandbook to commercialize student on-campus Software & Hardware club.</p>
-            <p className="publication-copy"><em className="publication-subdate">Mar 2022 - Sept 2022<a className='p-2'></a></em>Website Project: High-fidelity prototyping to create feasible, accessible, and cohesive definition of organization brand.</p>
-            <p className="publication-copy"><em className="publication-subdate">Sept 2021 - Feb 2022<a className='p-2'></a></em>SmartMusic Project: A classification model to interpret user enjoyment of a music segment, given continuous user brainwave data collected via EEG headband.</p>
+            <p className="publication-copy"><em className="publication-subdate">Sept 2022 - June 2023</em> Website Project: Development of React.JS siteware and brandbook to commercialize student on-campus Software & Hardware club.</p>
+            <p className="publication-copy"><em className="publication-subdate">Mar 2022 - Sept 2022</em> Website Project: High-fidelity prototyping to create feasible, accessible, and cohesive definition of organization brand.</p>
+            <p className="publication-copy"><em className="publication-subdate">Sept 2021 - Feb 2022</em> SmartMusic Project: A classification model to interpret user enjoyment of a music segment, given continuous user brainwave data collected via EEG headband.</p>
         </div>
 
         <h1 className="publications-heading publications-heading-spaced">Publications</h1>

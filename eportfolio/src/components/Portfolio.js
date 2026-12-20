@@ -8,7 +8,6 @@ import carousel1 from '../imgs/youFeed.png';
 import carousel2 from '../imgs/GardenSpace.png';
 import carousel3 from '../imgs/atlas.png';
 import carousel4 from '../imgs/OurFamily2.png';
-import carousel5 from '../imgs/Mexikhaanaa.png';
 import carousel6 from '../imgs/Veeve4.png';
 import carousel7 from '../imgs/syanptech.png';
 import carousel8 from '../imgs/dirtmasters.png';
